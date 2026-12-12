@@ -1,0 +1,153 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevcheronprojectfirst"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"DS_SQLSERVER_SP_password": {
+			"value": ""
+		},
+		"LS_ADLS_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_BULKCSV_PARQUET1_accountKey": {
+			"value": ""
+		},
+		"LS_CSVBULK_accountKey": {
+			"value": ""
+		},
+		"LS_EVENTFILES_accountKey": {
+			"value": ""
+		},
+		"LS_MANUALFILE_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_MULTIPLECSV_accountKey": {
+			"value": ""
+		},
+		"LS_MULTIPLEFILES_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_RESTAPIOUTPUT_accountKey": {
+			"value": ""
+		},
+		"LS_SINK_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVER_ADLS_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_ADLS_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_SQL_SDLS_accountKey": {
+			"value": ""
+		},
+		"LS_SRC_SQLSERVER_ADLS_password": {
+			"value": ""
+		},
+		"LS_STO_EVENT_PARQUIT_accountKey": {
+			"value": ""
+		},
+		"LS_STO_EVENT_TRIGGER_accountKey": {
+			"value": ""
+		},
+		"Ls_Parquet1_Sink_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://adlsdevexcelsourceazde.dfs.core.windows.net/"
+		},
+		"DS_SQLSERVER_SP_properties_typeProperties_server": {
+			"value": "DESKTOP-OSR6ENO"
+		},
+		"DS_SQLSERVER_SP_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"DS_SQLSERVER_SP_properties_typeProperties_userName": {
+			"value": "ADFL"
+		},
+		"LS_ADLS_CSV_properties_typeProperties_url": {
+			"value": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_BULKCSV_PARQUET1_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvoutputtirgger.dfs.core.windows.net/"
+		},
+		"LS_CSVBULK_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtriggerb12c.dfs.core.windows.net/"
+		},
+		"LS_EVENTFILES_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtriggerb12c.dfs.core.windows.net/"
+		},
+		"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvoutputtirgger.dfs.core.windows.net/"
+		},
+		"LS_MULTIPLECSV_properties_typeProperties_url": {
+			"value": "https://adlsdevmultiplefiles.dfs.core.windows.net/"
+		},
+		"LS_MULTIPLEFILES_CSV_properties_typeProperties_url": {
+			"value": "https://adlsdevmultiplefilessink.dfs.core.windows.net/"
+		},
+		"LS_RESTAPI_properties_typeProperties_url": {
+			"value": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_RESTAPIOUTPUT_properties_typeProperties_url": {
+			"value": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SINK_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevsinkstoazde.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_CSV_properties_typeProperties_url": {
+			"value": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_ADLS_properties_typeProperties_server": {
+			"value": "DESKTOP-OSR6ENO"
+		},
+		"LS_SQLSERVER_ADLS_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_ADLS_properties_typeProperties_userName": {
+			"value": "ADFL"
+		},
+		"LS_SQLSERVER_ADLS_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SQL_SDLS_properties_typeProperties_url": {
+			"value": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_server": {
+			"value": "localhost"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_database": {
+			"value": "vbglobal"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_userName": {
+			"value": "gsdfgd"
+		},
+		"LS_STO_EVENT_PARQUIT_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvoutputtirgger.dfs.core.windows.net/"
+		},
+		"LS_STO_EVENT_TRIGGER_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtriggerb12c.dfs.core.windows.net/"
+		},
+		"Ls_Parquet1_Sink_properties_typeProperties_url": {
+			"value": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"STO_EVENT_TRIGGER_properties_typeProperties_scope": {
+			"value": "/subscriptions/fcaca962-e826-454a-a6f3-457a4a71dfa4/resourceGroups/rgdevcheronproject/providers/Microsoft.Storage/storageAccounts/adlsdevcsvtriggerb12c"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}

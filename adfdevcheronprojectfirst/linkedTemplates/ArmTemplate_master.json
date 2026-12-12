@@ -1,0 +1,404 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adfdevcheronprojectfirst"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage1'"
+		},
+		"DS_SQLSERVER_SP_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'DS_SQLSERVER_SP'"
+		},
+		"LS_ADLS_CSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ADLS_CSV'"
+		},
+		"LS_BULKCSV_PARQUET1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_BULKCSV_PARQUET1'"
+		},
+		"LS_CSVBULK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_CSVBULK'"
+		},
+		"LS_EVENTFILES_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_EVENTFILES'"
+		},
+		"LS_MANUALFILE_PARQUET_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_MANUALFILE_PARQUET'"
+		},
+		"LS_MULTIPLECSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_MULTIPLECSV'"
+		},
+		"LS_MULTIPLEFILES_CSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_MULTIPLEFILES_CSV'"
+		},
+		"LS_RESTAPIOUTPUT_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_RESTAPIOUTPUT'"
+		},
+		"LS_SINK_PARQUET_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SINK_PARQUET'"
+		},
+		"LS_SOURCE_CSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SOURCE_CSV'"
+		},
+		"LS_SQLSERVER_ADLS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SQLSERVER_ADLS'"
+		},
+		"LS_SQLSERVER_ADLS_PARQUET_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SQLSERVER_ADLS_PARQUET'"
+		},
+		"LS_SQL_SDLS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SQL_SDLS'"
+		},
+		"LS_SRC_SQLSERVER_ADLS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SRC_SQLSERVER_ADLS'"
+		},
+		"LS_STO_EVENT_PARQUIT_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_STO_EVENT_PARQUIT'"
+		},
+		"LS_STO_EVENT_TRIGGER_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_STO_EVENT_TRIGGER'"
+		},
+		"Ls_Parquet1_Sink_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'Ls_Parquet1_Sink'"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevexcelsourceazde.dfs.core.windows.net/"
+		},
+		"DS_SQLSERVER_SP_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-OSR6ENO"
+		},
+		"DS_SQLSERVER_SP_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"DS_SQLSERVER_SP_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "ADFL"
+		},
+		"LS_ADLS_CSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_BULKCSV_PARQUET1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevcsvoutputtirgger.dfs.core.windows.net/"
+		},
+		"LS_CSVBULK_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevcsvtriggerb12c.dfs.core.windows.net/"
+		},
+		"LS_EVENTFILES_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevcsvtriggerb12c.dfs.core.windows.net/"
+		},
+		"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevcsvoutputtirgger.dfs.core.windows.net/"
+		},
+		"LS_MULTIPLECSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevmultiplefiles.dfs.core.windows.net/"
+		},
+		"LS_MULTIPLEFILES_CSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevmultiplefilessink.dfs.core.windows.net/"
+		},
+		"LS_RESTAPI_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_RESTAPIOUTPUT_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SINK_PARQUET_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsinkstoazde.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_CSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_ADLS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-OSR6ENO"
+		},
+		"LS_SQLSERVER_ADLS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_ADLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "ADFL"
+		},
+		"LS_SQLSERVER_ADLS_PARQUET_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SQL_SDLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "vbglobal"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "gsdfgd"
+		},
+		"LS_STO_EVENT_PARQUIT_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevcsvoutputtirgger.dfs.core.windows.net/"
+		},
+		"LS_STO_EVENT_TRIGGER_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevcsvtriggerb12c.dfs.core.windows.net/"
+		},
+		"Ls_Parquet1_Sink_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevsourceproject1.dfs.core.windows.net/"
+		},
+		"STO_EVENT_TRIGGER_properties_typeProperties_scope": {
+			"type": "string",
+			"defaultValue": "/subscriptions/fcaca962-e826-454a-a6f3-457a4a71dfa4/resourceGroups/rgdevcheronproject/providers/Microsoft.Storage/storageAccounts/adlsdevcsvtriggerb12c"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adfdevcheronprojectfirst_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"AzureDataLakeStorage1_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage1_accountKey')]"
+					},
+					"LS_ADLS_CSV_accountKey": {
+						"value": "[parameters('LS_ADLS_CSV_accountKey')]"
+					},
+					"LS_BULKCSV_PARQUET1_accountKey": {
+						"value": "[parameters('LS_BULKCSV_PARQUET1_accountKey')]"
+					},
+					"LS_CSVBULK_accountKey": {
+						"value": "[parameters('LS_CSVBULK_accountKey')]"
+					},
+					"LS_EVENTFILES_accountKey": {
+						"value": "[parameters('LS_EVENTFILES_accountKey')]"
+					},
+					"LS_MANUALFILE_PARQUET_accountKey": {
+						"value": "[parameters('LS_MANUALFILE_PARQUET_accountKey')]"
+					},
+					"LS_MULTIPLECSV_accountKey": {
+						"value": "[parameters('LS_MULTIPLECSV_accountKey')]"
+					},
+					"LS_MULTIPLEFILES_CSV_accountKey": {
+						"value": "[parameters('LS_MULTIPLEFILES_CSV_accountKey')]"
+					},
+					"LS_RESTAPIOUTPUT_accountKey": {
+						"value": "[parameters('LS_RESTAPIOUTPUT_accountKey')]"
+					},
+					"LS_SINK_PARQUET_accountKey": {
+						"value": "[parameters('LS_SINK_PARQUET_accountKey')]"
+					},
+					"LS_SOURCE_CSV_accountKey": {
+						"value": "[parameters('LS_SOURCE_CSV_accountKey')]"
+					},
+					"LS_SQLSERVER_ADLS_PARQUET_accountKey": {
+						"value": "[parameters('LS_SQLSERVER_ADLS_PARQUET_accountKey')]"
+					},
+					"LS_SQL_SDLS_accountKey": {
+						"value": "[parameters('LS_SQL_SDLS_accountKey')]"
+					},
+					"LS_SRC_SQLSERVER_ADLS_password": {
+						"value": "[parameters('LS_SRC_SQLSERVER_ADLS_password')]"
+					},
+					"LS_STO_EVENT_PARQUIT_accountKey": {
+						"value": "[parameters('LS_STO_EVENT_PARQUIT_accountKey')]"
+					},
+					"LS_STO_EVENT_TRIGGER_accountKey": {
+						"value": "[parameters('LS_STO_EVENT_TRIGGER_accountKey')]"
+					},
+					"Ls_Parquet1_Sink_accountKey": {
+						"value": "[parameters('Ls_Parquet1_Sink_accountKey')]"
+					},
+					"AzureDataLakeStorage1_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage1_properties_typeProperties_url')]"
+					},
+					"LS_ADLS_CSV_properties_typeProperties_url": {
+						"value": "[parameters('LS_ADLS_CSV_properties_typeProperties_url')]"
+					},
+					"LS_BULKCSV_PARQUET1_properties_typeProperties_url": {
+						"value": "[parameters('LS_BULKCSV_PARQUET1_properties_typeProperties_url')]"
+					},
+					"LS_CSVBULK_properties_typeProperties_url": {
+						"value": "[parameters('LS_CSVBULK_properties_typeProperties_url')]"
+					},
+					"LS_EVENTFILES_properties_typeProperties_url": {
+						"value": "[parameters('LS_EVENTFILES_properties_typeProperties_url')]"
+					},
+					"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+						"value": "[parameters('LS_MANUALFILE_PARQUET_properties_typeProperties_url')]"
+					},
+					"LS_MULTIPLECSV_properties_typeProperties_url": {
+						"value": "[parameters('LS_MULTIPLECSV_properties_typeProperties_url')]"
+					},
+					"LS_MULTIPLEFILES_CSV_properties_typeProperties_url": {
+						"value": "[parameters('LS_MULTIPLEFILES_CSV_properties_typeProperties_url')]"
+					},
+					"LS_RESTAPI_properties_typeProperties_url": {
+						"value": "[parameters('LS_RESTAPI_properties_typeProperties_url')]"
+					},
+					"LS_RESTAPIOUTPUT_properties_typeProperties_url": {
+						"value": "[parameters('LS_RESTAPIOUTPUT_properties_typeProperties_url')]"
+					},
+					"LS_SINK_PARQUET_properties_typeProperties_url": {
+						"value": "[parameters('LS_SINK_PARQUET_properties_typeProperties_url')]"
+					},
+					"LS_SOURCE_CSV_properties_typeProperties_url": {
+						"value": "[parameters('LS_SOURCE_CSV_properties_typeProperties_url')]"
+					},
+					"LS_SQLSERVER_ADLS_PARQUET_properties_typeProperties_url": {
+						"value": "[parameters('LS_SQLSERVER_ADLS_PARQUET_properties_typeProperties_url')]"
+					},
+					"LS_SQL_SDLS_properties_typeProperties_url": {
+						"value": "[parameters('LS_SQL_SDLS_properties_typeProperties_url')]"
+					},
+					"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_server": {
+						"value": "[parameters('LS_SRC_SQLSERVER_ADLS_properties_typeProperties_server')]"
+					},
+					"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_database": {
+						"value": "[parameters('LS_SRC_SQLSERVER_ADLS_properties_typeProperties_database')]"
+					},
+					"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SRC_SQLSERVER_ADLS_properties_typeProperties_userName')]"
+					},
+					"LS_STO_EVENT_PARQUIT_properties_typeProperties_url": {
+						"value": "[parameters('LS_STO_EVENT_PARQUIT_properties_typeProperties_url')]"
+					},
+					"LS_STO_EVENT_TRIGGER_properties_typeProperties_url": {
+						"value": "[parameters('LS_STO_EVENT_TRIGGER_properties_typeProperties_url')]"
+					},
+					"Ls_Parquet1_Sink_properties_typeProperties_url": {
+						"value": "[parameters('Ls_Parquet1_Sink_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "adfdevcheronprojectfirst_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"DS_SQLSERVER_SP_password": {
+						"value": "[parameters('DS_SQLSERVER_SP_password')]"
+					},
+					"LS_SQLSERVER_ADLS_password": {
+						"value": "[parameters('LS_SQLSERVER_ADLS_password')]"
+					},
+					"DS_SQLSERVER_SP_properties_typeProperties_server": {
+						"value": "[parameters('DS_SQLSERVER_SP_properties_typeProperties_server')]"
+					},
+					"DS_SQLSERVER_SP_properties_typeProperties_database": {
+						"value": "[parameters('DS_SQLSERVER_SP_properties_typeProperties_database')]"
+					},
+					"DS_SQLSERVER_SP_properties_typeProperties_userName": {
+						"value": "[parameters('DS_SQLSERVER_SP_properties_typeProperties_userName')]"
+					},
+					"LS_SQLSERVER_ADLS_properties_typeProperties_server": {
+						"value": "[parameters('LS_SQLSERVER_ADLS_properties_typeProperties_server')]"
+					},
+					"LS_SQLSERVER_ADLS_properties_typeProperties_database": {
+						"value": "[parameters('LS_SQLSERVER_ADLS_properties_typeProperties_database')]"
+					},
+					"LS_SQLSERVER_ADLS_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SQLSERVER_ADLS_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'adfdevcheronprojectfirst_ArmTemplate_0')]"
+			]
+		},
+		{
+			"name": "adfdevcheronprojectfirst_ArmTemplate_2",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_2.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"STO_EVENT_TRIGGER_properties_typeProperties_scope": {
+						"value": "[parameters('STO_EVENT_TRIGGER_properties_typeProperties_scope')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'adfdevcheronprojectfirst_ArmTemplate_1')]"
+			]
+		}
+	]
+}
