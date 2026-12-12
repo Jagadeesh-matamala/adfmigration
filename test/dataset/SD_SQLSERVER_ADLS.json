@@ -1,0 +1,17 @@
+{
+	"name": "SD_SQLSERVER_ADLS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SQLSERVER_ADLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "HumanResources",
+			"table": "Employee"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
